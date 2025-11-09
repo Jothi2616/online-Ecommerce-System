@@ -8,8 +8,8 @@ const products = [
   originalPrice: '₹2,499',
   discount: '70% off',
   ratings: 48,
-  
-  image: '174b5ea6085ee061c43c7b93059e7ac5.jpg'
+
+  image: 'cleanIMG/174b5ea6085ee061c43c7b93059e7ac5.jpg'
 },
 
 {
@@ -20,8 +20,8 @@ const products = [
   originalPrice: '₹1,599',
   discount: '30% off',
   ratings: 40,
-  
-  image: '634ee48fe842ab0dc05e1df8-mens-jeans-denim-jeans-regular-fit-5.jpg'
+
+  image: 'cleanIMG/634ee48fe842ab0dc05e1df8-mens-jeans-denim-jeans-regular-fit-5.jpg'
 },
 
 {
@@ -32,8 +32,8 @@ const products = [
   originalPrice: '₹1,399',
   discount: '20% off',
   ratings: 42,
-  
-  image: 'il_300x300.5819336339_far3.jpg'
+
+  image: 'cleanIMG/il_300x300.5819336339_far3.jpg'
 },
 {
   id: 5,
@@ -43,8 +43,8 @@ const products = [
   originalPrice: '₹2,499',
   discount: '40% off',
   ratings: 47,
-  
-  image: 'e56b799b365e63c41041feb38fb7e965.jpg'
+
+  image: 'cleanIMG/e56b799b365e63c41041feb38fb7e965.jpg'
 },
 
 {
@@ -55,8 +55,8 @@ const products = [
   originalPrice: '₹1,299',
   discount: '40% off',
   ratings: 39,
-  
-  image: 'kessa-wsr353-amrita-block-print-short-kurti-front-hd.jpg'
+
+  image: 'cleanIMG/kessa-wsr353-amrita-block-print-short-kurti-front-hd.jpg'
 },
 {
   id: 8,
@@ -66,8 +66,8 @@ const products = [
   originalPrice: '₹1,199',
   discount: '60% off',
   ratings: 45,
-  
-  image: 'different-types-of-nightwear-for-women-bewakoof-blog-11-1615361640.webp'
+
+  image: 'cleanIMG/different-types-of-nightwear-for-women-bewakoof-blog-11-1615361640.webp'
 },
 {
   id: 9,
@@ -77,8 +77,8 @@ const products = [
   originalPrice: '₹1,299',
   discount: '45% off',
   ratings: 42,
-  
-  image: 'Silk-Saree-with-blouse-in-Pink-colour-13411.jpg'
+
+  image: 'cleanIMG/Silk-Saree-with-blouse-in-Pink-colour-13411.jpg'
 },
 {
   id: 10,
@@ -88,8 +88,8 @@ const products = [
   originalPrice: '₹699',
   discount: '55% off',
   ratings: 37,
-  
-  image: 'Chikan-Kurtis.webp'
+
+  image: 'cleanIMG/Chikan-Kurtis.webp'
 },
 {
   id: 11,
@@ -99,8 +99,8 @@ const products = [
   originalPrice: '₹999',
   discount: '60% off',
   ratings: 40,
-  
-  image: 'kids dangri casual wear.jpg'
+
+  image: 'cleanIMG/kids dangri casual wear.jpg'
 },
 {
   id: 12,
@@ -110,8 +110,8 @@ const products = [
   originalPrice: '₹799',
   discount: '70% off',
   ratings: 48,
-  
-  image: 'p7-2.jpg'
+
+  image: 'cleanIMG/p7-2.jpg'
 },
 {
   id: 13,
@@ -121,8 +121,8 @@ const products = [
   originalPrice: '₹2,499',
   discount: '20% off',
   ratings: 44,
-  
-  image: 'fashion-model-kids-free-photo.jpg'
+
+  image: 'cleanIMG/fashion-model-kids-free-photo.jpg'
 },
 {
   id: 14,
@@ -132,8 +132,8 @@ const products = [
   originalPrice: '1,299',
   discount: '50% off',
   ratings: 43,
-  
-  image: '53c1cb8eb8da01fa3f3216446aef0c34.jpg'
+
+  image: 'cleanIMG/53c1cb8eb8da01fa3f3216446aef0c34.jpg'
 },
 {
   id: 15,
@@ -143,8 +143,8 @@ const products = [
   originalPrice: '₹1,299',
   discount: '50% off',
   ratings: 41,
-  
-  image: '25ea93212fa964b90112624b493b4eaa.jpg'
+
+  image: 'cleanIMG/25ea93212fa964b90112624b493b4eaa.jpg'
 },
 {
   id: 16,
@@ -154,8 +154,8 @@ const products = [
   originalPrice: '₹1,499',
   discount: '60% off',
   ratings: 47,
-  
-  image: 'fbfa7456-8758-40f0-a324-3eaafafa21661662824302149Dresses1.jpg'
+
+  image: 'cleanIMG/fbfa7456-8758-40f0-a324-3eaafafa21661662824302149Dresses1.jpg'
 },
  {
   id: 17,
@@ -165,8 +165,8 @@ const products = [
   originalPrice: '₹999',
   discount: '70% off',
   ratings: 40,
-  
-  image: 'oxford-shoes-6078993_1280.jpg'
+
+  image: 'cleanIMG/oxford-shoes-6078993_1280.jpg'
 },
 {
   id: 18,
@@ -176,8 +176,8 @@ const products = [
   originalPrice: '₹2,499',
   discount: '30% off',
   ratings: 41,
-  
-  image: 'beautiful-shoes-generative-ai-free-photo.jpg'
+
+  image: 'cleanIMG/beautiful-shoes-generative-ai-free-photo.jpg'
 },
 {
   id: 19,
@@ -187,7 +187,7 @@ const products = [
   originalPrice: '₹2,479',
   discount: '20% off',
   ratings: 38,
-  image: 'OIP.jpg'
+  image: 'cleanIMG/OIP.jpg'
 },
  {
   id: 20,
@@ -197,7 +197,7 @@ const products = [
   originalPrice: '₹2,499',
   discount: '60% off',
   ratings: 34,
-  image: 'getty_655998316_2000149920009280207_354374.jpg'
+  image: 'cleanIMG/getty_655998316_2000149920009280207_354374.jpg'
 },
 {
   id: 21,
@@ -207,7 +207,7 @@ const products = [
   originalPrice: '₹1,299',
   discount: '40% off',
   ratings: 45,
-  image: '60539434.jpg'
+  image: 'cleanIMG/60539434.jpg'
 },
 {
   id: 22,
@@ -217,8 +217,8 @@ const products = [
   originalPrice: '₹1,499',
   discount: '50% off',
   ratings: 38,
-  image: '2819733.jpg'
-},  
+  image: 'cleanIMG/2819733.jpg'
+},
 {
   id: 23,
   name: 'Skybags Riddle 1 Black 45 Cms Casual Standard Backpack',
@@ -227,7 +227,7 @@ const products = [
   originalPrice: '₹1,499',
   discount: '35% off',
   ratings: 49,
-  image: 'school-bags.jpg'
+  image: 'cleanIMG/school-bags.jpg'
 },
 {
   id: 24,
@@ -237,8 +237,8 @@ const products = [
   originalPrice: '₹2,299',
   discount: '30% off',
   ratings: 48,
-  image: 'OIP (2).jpg'
-},  
+  image: 'cleanIMG/OIP (2).jpg'
+},
 {
   id: 25,
   name: 'Airish Women Hand Bag/Shoulder Bag, MULTIPAL USE for School & Office',
@@ -247,8 +247,8 @@ const products = [
   originalPrice: '₹2,399',
   discount: '15% off',
   ratings: 41,
-  image: 'beautiful-elegance-and-luxury-fashion-women-handbag-or-purse-a-glamour-female-leather-hand-made-bag-concept-by-ai-generated-free-photo.jpg'
-},  
+  image: 'cleanIMG/beautiful-elegance-and-luxury-fashion-women-handbag-or-purse-a-glamour-female-leather-hand-made-bag-concept-by-ai-generated-free-photo.jpg'
+},
 {
   id: 26,
   name: 'Skybags Smol 15L Casual Drawstring Daypack',
@@ -257,8 +257,8 @@ const products = [
   originalPrice: '₹2,499',
   discount: '25% off',
   ratings: 47,
-  image: '1514-blue-bag-isolated-on-a-transparent-background-photo.jpg'
-},      
+  image: 'cleanIMG/1514-blue-bag-isolated-on-a-transparent-background-photo.jpg'
+},
 {
   id: 27,
   name: 'VINCENT CHASE EYEWEAR By Lenskart |Full Rim Square Sunglasses',
@@ -267,8 +267,8 @@ const products = [
   originalPrice: '₹200',
   discount: '20% off',
   ratings: 42,
-  image: 'OIP (3).jpg'
-}, 
+  image: 'cleanIMG/OIP (3).jpg'
+},
 {
   id: 28,
   name: 'IFLASH Small Octagonal Polarized Sunglasses for Women Men Classic Retro',
@@ -277,8 +277,8 @@ const products = [
   originalPrice: '₹206',
   discount: '70% off',
   ratings: 41,
-  image: 'OIP (1).jpg'
-}, 
+  image: 'cleanIMG/OIP (1).jpg'
+},
 {
   id: 29,
   name: 'Metal Frame Polygon Sun Glasses UV400 Protection',
@@ -287,8 +287,8 @@ const products = [
   originalPrice: '₹499',
   discount: '10% off',
   ratings: 40,
-  image: 'Saint-Laurent-Sunglasses-SL312M-011-58fw1500fh937.5.png'
-}, 
+  image: 'cleanIMG/Saint-Laurent-Sunglasses-SL312M-011-58fw1500fh937.5.png'
+},
 {
   id: 30,
   name: 'SUGAR Cosmetics Matte Attack Lipstick for Women | Transferproof',
@@ -297,8 +297,8 @@ const products = [
   originalPrice: '₹459',
   discount: '20% off',
   ratings: 36,
-  image: 'OIP (5).jpg'
-}, 
+  image: 'cleanIMG/OIP (5).jpg'
+},
 {
   id: 31,
   name: 'Maybelline New York Instant Age Rewind Dark Circles Treatment Concealer',
@@ -307,8 +307,8 @@ const products = [
   originalPrice: '₹499',
   discount: '40% off',
   ratings: 35,
-  image: 'OIP (4).jpg'
-}, 
+  image: 'cleanIMG/OIP (4).jpg'
+},
 {
   id: 32,
   name: 'FACES CANADA Ultime Pro Twist Eye Kajal Liner - Brown, 0.35g ',
@@ -317,8 +317,8 @@ const products = [
   originalPrice: '₹155',
   discount: '60% off',
   ratings: 46,
-  image: 'OIP (6).jpg'
-}, 
+  image: 'cleanIMG/OIP (6).jpg'
+},
 {
   id: 33,
   name: 'Pink colour lakme nailpolish-pink, 0.45g',
@@ -327,8 +327,8 @@ const products = [
   originalPrice: '₹150',
   discount: '50% off',
   ratings: 48,
-  image: 'pngtree-above-view-of-bottle-with-spilled-pink-nail-polish-image_15682490.jpg'
-}, 
+  image: 'cleanIMG/pngtree-above-view-of-bottle-with-spilled-pink-nail-polish-image_15682490.jpg'
+},
 ];
 
 let cart = JSON.parse(localStorage.getItem('cart')) || [];
