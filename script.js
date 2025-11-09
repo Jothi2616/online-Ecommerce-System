@@ -11,17 +11,7 @@ const products = [
   
   image: '174b5ea6085ee061c43c7b93059e7ac5.jpg'
 },
-{
-  id: 2,
-  name: 'Boldfit Jacket For Men Winter Wear Nylon Winter Standard Length Jacket',
-  category: 'Men',
-  price: '₹980',
-  originalPrice: '₹1,299',
-  discount: '20% off',
-  ratings: 44,
-  
-  image: '02-lestrange.webp'
-},
+
 {
   id: 3,
   name: ' Symbol Men Cotton Rich Stretchable Jeans | Casual Denim Slim Fit',
@@ -56,17 +46,7 @@ const products = [
   
   image: 'e56b799b365e63c41041feb38fb7e965.jpg'
 },
-{
-  id: 6,
-  name: 'Mast & Harbour Men Regular Fit Striped Casual Shirt',
-  category: 'Men',
-  price: '₹970',
-  originalPrice: '₹2,699',
-  discount: '30% off',
-  ratings: 41,
-  
-  image: 'men-s-white-cotton-shirt-538469-1661765773-1.webp'
-},
+
 {
   id: 7,
   name: 'Meesan Women Casual Ethnic 3/4 Sleeve Printed Tunic',
